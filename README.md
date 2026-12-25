@@ -1,6 +1,6 @@
-![Sai Sandeep Mamidala · AI systems and developer tools · Computer Engineering at New York University](./header.png)
+![Sai Sandeep Mamidala’s profile banner](./header.png)
 
-I’m a master’s student in Computer Engineering at NYU. I build AI systems that show where their answers came from and developer tools that catch problems before the next person clones the repo.
+I’m Sai Sandeep Mamidala, an AI engineer. I graduated from NYU in May with an MS in Computer Engineering. I build AI systems that show where their answers came from.
 
 [Portfolio](https://saisandeepmamidala.com) · [Repositories](https://github.com/Sandeep2229?tab=repositories)
 
