@@ -2,7 +2,7 @@
 
 # Hi, I’m Sai Sandeep Mamidala
 
-I’m an AI engineer based in San Francisco. I graduated from NYU in May with an MS in Computer Engineering. I build AI systems that show where their answers come from. I also write tools for things I find frustrating as a developer, like setup instructions that don’t work on a fresh checkout.
+I’m an AI engineer based in San Francisco. I hold a master’s degree in Computer Engineering from NYU. I build AI systems that show where their answers come from. I also write tools for things I find frustrating as a developer, like setup instructions that don’t work on a fresh checkout.
 
 [Portfolio](https://saisandeepmamidala.com)
 
